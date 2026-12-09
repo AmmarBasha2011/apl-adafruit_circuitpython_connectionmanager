@@ -1,20 +1,20 @@
 {
-  "name": "adafruit_circuitpython_connectionmanager",
-  "package": "adafruit-circuitpython-connectionmanager",
-  "version": "1.0.0",
-  "title": "مكتبة adafruit_circuitpython_connectionmanager — مكتبة adafruit_connection_manager للغة APL للغة APL",
-  "description": "مكتبة adafruit_connection_manager للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_connection_manager.",
-  "entry": "adafruit_circuitpython_connectionmanager_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adafruit-circuitpython-connectionmanager"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adafruit_circuitpython_connectionmanager"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_circuitpython_connectionmanager"
+ "name": "adafruit_circuitpython_connectionmanager",
+ "package": "adafruit-circuitpython-connectionmanager",
+ "version": "1.0.0",
+ "title": "مكتبة adafruit_circuitpython_connectionmanager للغة APL",
+ "description": "مكتبة adafruit_connection_manager للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_connection_manager.",
+ "entry": "adafruit_circuitpython_connectionmanager_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adafruit-circuitpython-connectionmanager"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adafruit_circuitpython_connectionmanager"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_circuitpython_connectionmanager"
 }
