@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة adafruit_circuitpython_connectionmanager للغة APL
 
 مكتبة adafruit_connection_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adafruit_connection_manager`.
